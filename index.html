@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoShield AI - Flood Prediction System</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#eef7f0;
+    margin:0;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    max-width:600px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#2e7d32;
+}
+
+input{
+    width:90%;
+    padding:12px;
+    margin:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+.result{
+    margin-top:20px;
+    padding:15px;
+    border-radius:10px;
+    display:none;
+}
+
+.low{
+    background:#c8e6c9;
+    color:#1b5e20;
+}
+
+.medium{
+    background:#fff3cd;
+    color:#856404;
+}
+
+.high{
+    background:#ffcdd2;
+    color:#b71c1c;
+}
+
+.features{
+    margin-top:25px;
+    text-align:left;
+}
+
+li{
+    margin:8px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌍 EcoShield AI</h1>
+<h3>Smart Flood Prediction & Disaster Alert System</h3>
+
+<input type="number" id="rainfall" placeholder="Rainfall (mm)">
+<input type="number" id="river" placeholder="River Level (m)">
+<input type="number" id="humidity" placeholder="Humidity (%)">
+
+<button onclick="predictFlood()">Predict Flood Risk</button>
+
+<div id="result" class="result"></div>
+
+<div class="features">
+<h3>System Features</h3>
+<ul>
+<li>✅ AI Flood Risk Prediction</li>
+<li>✅ Disaster Alert Dashboard</li>
+<li>✅ Environmental Monitoring</li>
+<li>✅ Emergency Evacuation Support</li>
+<li>✅ Community Safety Notifications</li>
+</ul>
+</div>
+
+</div>
+
+<script>
+
+function predictFlood(){
+
+    let rainfall = parseFloat(document.getElementById('rainfall').value);
+    let river = parseFloat(document.getElementById('river').value);
+  
